@@ -16,10 +16,10 @@ A machine learning application that predicts customer churn for a telecom provid
 ## Project Structure
 
 ```
-.
+Telecom-Customers-Churn-Predictor/
 ├── app.py                                   # Streamlit web application
-├── Telecom_Customers_Churn_Predictor.ipynb  # Jupyter notebook
-├── Telecom_Customers_Churn.xlsx             # Dataset
+├── telecom_customers_churn_predictor.ipynb  # Jupyter notebook
+├── telecom_customers_churn.xlsx             # Dataset
 ├── requirements.txt                         # Python dependencies
 └── README.md                                # README
 ```
